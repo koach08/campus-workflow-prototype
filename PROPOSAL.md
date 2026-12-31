@@ -2,6 +2,11 @@
 
 **目標**は全学のメール・掲示板・委員会・申請・資料管理を置換することではなく、職員が管理する正規資料と通知を教員・職員の行動につなぎ、必要な仕事を見落とさず、根拠を探す手間を減らすこと。既存の便利な権限管理・機密管理・決裁・予約は維持する。
 
+## 他国・企業への適用
+大学の規程、兼務、委員会、施設予約の課題を最初の具体的な検証対象とする。将来は組織・国別の役割、文書分類、規程の施行日、承認経路、言語、保存期限を設定可能とする。企業の部門・プロジェクト、他国の大学・教育機関への応用可能性を検証する。各国法令への適合や現行の多言語利用は保証しない。
+
+**English summary:** This concept explores an evidence-backed, access-aware work portal for education institutions and potentially companies. Configurable roles and document policies, action queues, room booking, approval flows and records would adapt to each institution and jurisdiction. All content is synthetic, and the prototype does not connect to a real AI or operational system. [Live demo (Japanese)](https://koach08.github.io/campus-workflow-prototype/) · [GitHub Sponsors](https://github.com/sponsors/koach08). Collaboration and licensing discussions are welcome; no commercial license or redistribution rights are granted.
+
 ## 既存製品と差別化（2026年12月31日公式資料照合）
 - [Garoonの機能](https://garoon.cybozu.co.jp/function/)：予定・施設予約・ポータル・ファイル・掲示板・ワークフロー・メッセージ等。
 - [Garoon AIラボ](https://garoon.cybozu.co.jp/function/garoon_ai_labo/)：文章作成補助、議論の要約・次の行動整理、予定要約、ヘルプ回答等。既にAI機能を提供している。
