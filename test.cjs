@@ -26,3 +26,14 @@ assert.ok(notice.task.action);
 assert.equal(c.search('全学通知','research').length,0);
 assert.equal(c.search('全学通知','teaching').length,1);
 console.log('9 additional authorization and publication assertions passed');
+
+let requests=[];
+const r=c.submitRequest(requests,'teaching','class');
+assert.ok(r);assert.equal(c.submitRequest(requests,'teaching','class'),null);
+assert.equal(c.submitRequest(requests,'staff','travel'),null);assert.equal(c.submitRequest(requests,'teaching','research'),null);
+assert.equal(c.visibleRequests(requests,'research').length,0);assert.equal(c.visibleRequests(requests,'staff').length,1);
+assert.equal(c.reviewRequest(requests,'teaching',r.id,'approved'),false);assert.equal(c.reviewRequest(requests,'staff',r.id,'returned'),true);
+assert.equal(c.resubmitRequest(requests,'faculty',r.id),false);assert.equal(c.resubmitRequest(requests,'teaching',r.id),true);
+assert.equal(c.reviewRequest(requests,'staff',r.id,'approved'),true);assert.equal(c.reviewRequest(requests,'staff',r.id,'returned'),false);
+assert.equal(c.visibleRequests(requests,'teaching')[0].status,'approved');assert.equal(r.history.length,4);
+console.log('14 role-specific procedure assertions passed');
